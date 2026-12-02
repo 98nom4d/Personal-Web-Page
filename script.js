@@ -3,7 +3,7 @@
 /* ===== Configuración de contacto =====
    whatsapp: número con prefijo de país, sin "+" ni espacios.
    email: déjelo vacío ('') para ocultar el enlace de correo. */
-const CONTACT = { whatsapp: '34653819815', email: '' };
+const CONTACT = { whatsapp: '34653819815', email: 'jbarros848@gmail.com' };
 
 const i18n = {
   es: {
