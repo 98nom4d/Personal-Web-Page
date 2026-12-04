@@ -49,7 +49,9 @@ const i18n = {
     contactKicker: 'CONTACTO', availability: 'ABIERTO A NUEVOS PROYECTOS', contactTitle1: '¿Tienes un', contactTitle2: 'proyecto en mente?',
     contactLead: 'Cuéntame qué necesitas. Podemos hablar de una web nueva, una mejora, un dashboard o una idea que todavía está tomando forma.',
     contactButton: 'Escríbeme por WhatsApp', contactAlt: 'También por:', base: 'ESPAÑA · TRABAJO REMOTO', footerMade: 'DISEÑO Y DESARROLLO PROPIO', backTop: 'VOLVER ARRIBA',
-    waMsg: 'Hola Jair, he visto tu portafolio y me gustaría hablar sobre un proyecto.', waTopic: 'Servicio', mailSubject: 'Consulta sobre proyecto web',
+    waMsg: 'Hola Jair, he visto tu portafolio y me gustaría hablar sobre un proyecto.', waTopic: 'Servicio',
+    mailSubject: 'Solicitud de presupuesto',
+    mailBody: 'Hola Jair,\n\nHe visto tu portafolio y me gustaría solicitar un presupuesto para un proyecto.\n\nMi proyecto consiste en:\n\nQuedo a la espera de tu respuesta.\n\nGracias.',
     pageTitle: 'Jair Júnior — Desarrollo web y datos', meta: 'Jair Júnior — desarrollo web, aplicaciones a medida y dashboards de datos para negocios y profesionales.'
   },
   pt: {
@@ -92,7 +94,9 @@ const i18n = {
     contactKicker: 'CONTATO', availability: 'DISPONÍVEL PARA NOVOS PROJETOS', contactTitle1: 'Tem um', contactTitle2: 'projeto em mente?',
     contactLead: 'Conte o que você precisa. Podemos conversar sobre um novo site, uma melhoria, um dashboard ou uma ideia ainda em desenvolvimento.',
     contactButton: 'Chame no WhatsApp', contactAlt: 'Também por:', base: 'ESPANHA · TRABALHO REMOTO', footerMade: 'DESIGN E DESENVOLVIMENTO PRÓPRIOS', backTop: 'VOLTAR AO TOPO',
-    waMsg: 'Olá Jair, vi seu portfólio e gostaria de conversar sobre um projeto.', waTopic: 'Serviço', mailSubject: 'Contato sobre projeto web',
+    waMsg: 'Olá Jair, vi seu portfólio e gostaria de conversar sobre um projeto.', waTopic: 'Serviço',
+    mailSubject: 'Solicitação de orçamento',
+    mailBody: 'Olá Jair,\n\nConheci seu portfólio e gostaria de solicitar um orçamento para um projeto.\n\nMeu projeto consiste em:\n\nAguardo seu retorno.\n\nObrigado!',
     pageTitle: 'Jair Júnior — Desenvolvimento web e dados', meta: 'Jair Júnior — desenvolvimento web, aplicações sob medida e dashboards de dados para negócios e profissionais.'
   },
   en: {
@@ -135,7 +139,9 @@ const i18n = {
     contactKicker: 'CONTACT', availability: 'OPEN FOR NEW PROJECTS', contactTitle1: 'Have a project', contactTitle2: 'in mind?',
     contactLead: 'Tell me what you need. We can discuss a new website, an improvement, a dashboard, or an idea that is still taking shape.',
     contactButton: 'Message me on WhatsApp', contactAlt: 'Also by:', base: 'SPAIN · REMOTE WORK', footerMade: 'INDEPENDENT DESIGN & DEVELOPMENT', backTop: 'BACK TO TOP',
-    waMsg: 'Hi Jair, I saw your portfolio and would like to discuss a project.', waTopic: 'Service', mailSubject: 'Web project inquiry',
+    waMsg: 'Hi Jair, I saw your portfolio and would like to discuss a project.', waTopic: 'Service',
+    mailSubject: 'Request for a quote',
+    mailBody: 'Hi Jair,\n\nI saw your portfolio and would like to request a quote for a project.\n\nMy project consists of:\n\nI look forward to hearing from you.\n\nThank you!',
     pageTitle: 'Jair Júnior — Web development and data', meta: 'Jair Júnior — web development, custom applications and data dashboards for businesses and professionals.'
   }
 };
@@ -185,16 +191,16 @@ function changeLanguage(lang, persist) {
   const hasEmail = Boolean(CONTACT.email);
   document.querySelectorAll('[data-email-wrap]').forEach(w => { w.hidden = !hasEmail; });
   document.querySelectorAll('[data-email]').forEach(a => {
-  if (!hasEmail) return;
+    if (!hasEmail) return;
 
-  a.href = 'mailto:' + CONTACT.email +
-    '?subject=' + encodeURIComponent(t.mailSubject) +
-    '&body=' + encodeURIComponent(t.mailBody);
+    a.href = 'mailto:' + CONTACT.email +
+      '?subject=' + encodeURIComponent(t.mailSubject) +
+      '&body=' + encodeURIComponent(t.mailBody);
 
-  if (a.hasAttribute('data-email-text')) {
-    a.textContent = CONTACT.email;
-  }
-});
+    if (a.hasAttribute('data-email-text')) {
+      a.textContent = CONTACT.email;
+    }
+  });
   languageButtons.forEach(b => {
     const active = b.dataset.lang === lang;
     b.classList.toggle('active', active);
