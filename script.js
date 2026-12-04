@@ -3,16 +3,16 @@
 /* ===== Configuración de contacto =====
    whatsapp: número con prefijo de país, sin "+" ni espacios.
    email: déjelo vacío ('') para ocultar el enlace de correo. */
-const CONTACT = { whatsapp: '34653819815', email: 'jbarros848@gmail.com' };
+const CONTACT = { whatsapp: '34653819815', email: '' };
 
 const i18n = {
   es: {
     skip: 'Saltar al contenido', navLabel: 'Navegación principal', homeLabel: 'Jair Júnior, inicio', langLabel: 'Idioma', menuOpen: 'Abrir menú', menuClose: 'Cerrar menú',
     navServices: 'Servicios', navWork: 'Proyectos', navAbout: 'Sobre mí', navContact: 'Contacto', talk: 'Hablemos',
-    heroEyebrow: 'DESARROLLO WEB Y DATOS / ESPAÑA · REMOTO', heroTitle1: 'Ideas claras.', heroTitle2: 'Webs bien hechas.',
+    heroEyebrow: 'JAIR JÚNIOR / DESARROLLO WEB Y DATOS · ESPAÑA', heroTitle1: 'Ideas claras.', heroTitle2: 'Webs bien hechas.',
     heroIntro: 'Creo webs, aplicaciones y dashboards a medida para negocios y profesionales. Claros, rápidos y fáciles de mantener.',
     viewWork: 'Ver proyectos', startProject: 'Cuéntame tu idea ↗', scroll: 'DESLIZA PARA EXPLORAR',
-    mockLabel: 'JJ / TALLER DIGITAL', mockUrl: 'portfolio / trabajos', mockCaption: 'SELECCIÓN / TRABAJOS', mockBig1: 'Hecho a', mockBig2: 'medida.', mockSide: 'WEB + DATOS',
+    mockLabel: 'JAIR / TALLER DIGITAL', mockUrl: 'portfolio / trabajos', mockCaption: 'SELECCIÓN / TRABAJOS', mockBig1: 'Hecho a', mockBig2: 'medida.', mockSide: 'WEB + DATOS',
     servicesKicker: 'SERVICIOS', servicesTitle: 'Lo que puedo<br><i>hacer por ti.</i>',
     servicesLead: 'Cada negocio necesita algo distinto. Mi trabajo es encontrar una solución útil, sencilla de mantener y con una buena experiencia de uso.',
     service1Title: 'Páginas web', service1Desc: 'Sitios profesionales, rápidos y adaptados a móvil, con el contenido y la estructura que tu negocio necesita.',
@@ -52,10 +52,10 @@ const i18n = {
   pt: {
     skip: 'Pular para o conteúdo', navLabel: 'Navegação principal', homeLabel: 'Jair Júnior, início', langLabel: 'Idioma', menuOpen: 'Abrir menu', menuClose: 'Fechar menu',
     navServices: 'Serviços', navWork: 'Projetos', navAbout: 'Sobre mim', navContact: 'Contato', talk: 'Vamos conversar',
-    heroEyebrow: 'DESENVOLVIMENTO WEB E DADOS / ESPANHA · REMOTO', heroTitle1: 'Ideias claras.', heroTitle2: 'Sites bem feitos.',
+    heroEyebrow: 'JAIR JÚNIOR / DESENVOLVIMENTO WEB E DADOS · ESPANHA', heroTitle1: 'Ideias claras.', heroTitle2: 'Sites bem feitos.',
     heroIntro: 'Crio sites, aplicações e dashboards sob medida para negócios e profissionais. Claros, rápidos e fáceis de manter.',
     viewWork: 'Ver projetos', startProject: 'Conte sua ideia ↗', scroll: 'ROLE PARA EXPLORAR',
-    mockLabel: 'JJ / OFICINA DIGITAL', mockUrl: 'portfólio / trabalhos', mockCaption: 'SELEÇÃO / TRABALHOS', mockBig1: 'Sob', mockBig2: 'medida.', mockSide: 'WEB + DADOS',
+    mockLabel: 'JAIR / OFICINA DIGITAL', mockUrl: 'portfólio / trabalhos', mockCaption: 'SELEÇÃO / TRABALHOS', mockBig1: 'Sob', mockBig2: 'medida.', mockSide: 'WEB + DADOS',
     servicesKicker: 'SERVIÇOS', servicesTitle: 'O que posso<br><i>fazer por você.</i>',
     servicesLead: 'Cada negócio tem necessidades diferentes. Meu trabalho é encontrar uma solução útil, fácil de manter e agradável de usar.',
     service1Title: 'Sites', service1Desc: 'Sites profissionais, rápidos e responsivos, com o conteúdo e a estrutura que seu negócio precisa.',
@@ -95,10 +95,10 @@ const i18n = {
   en: {
     skip: 'Skip to content', navLabel: 'Main navigation', homeLabel: 'Jair Júnior, home', langLabel: 'Language', menuOpen: 'Open menu', menuClose: 'Close menu',
     navServices: 'Services', navWork: 'Projects', navAbout: 'About', navContact: 'Contact', talk: "Let's talk",
-    heroEyebrow: 'WEB DEVELOPMENT & DATA / SPAIN · REMOTE', heroTitle1: 'Clear ideas.', heroTitle2: 'Well-built websites.',
+    heroEyebrow: 'JAIR JÚNIOR / WEB DEVELOPMENT & DATA · SPAIN', heroTitle1: 'Clear ideas.', heroTitle2: 'Well-built websites.',
     heroIntro: 'I build custom websites, web apps and dashboards for businesses and professionals. Clear, fast and easy to maintain.',
     viewWork: 'See projects', startProject: 'Tell me your idea ↗', scroll: 'SCROLL TO EXPLORE',
-    mockLabel: 'JJ / DIGITAL WORKSHOP', mockUrl: 'portfolio / work', mockCaption: 'SELECTED / WORKS', mockBig1: 'Built to', mockBig2: 'work.', mockSide: 'WEB + DATA',
+    mockLabel: 'JAIR / DIGITAL WORKSHOP', mockUrl: 'portfolio / work', mockCaption: 'SELECTED / WORKS', mockBig1: 'Built to', mockBig2: 'work.', mockSide: 'WEB + DATA',
     servicesKicker: 'SERVICES', servicesTitle: 'What I can<br><i>build for you.</i>',
     servicesLead: 'Every business is different. My job is to find a useful solution that is easy to maintain and enjoyable to use.',
     service1Title: 'Websites', service1Desc: 'Professional, fast and responsive websites, with the structure and content your business needs.',

@@ -63,7 +63,12 @@ h1 em,h2 i{letter-spacing:-.03em}
 .service-row h3,.project-details h3{letter-spacing:-.03em}
 .mock-big{letter-spacing:-.045em}
 .hero-showcase .mock-big{font-size:clamp(40px,5vw,78px)}
-.brand-mark{letter-spacing:-.08em}
+.brand-mark{display:flex;align-items:center;font:800 27px/1 'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.04em}
+.brand-prompt{color:var(--accent);margin-right:.4em}
+.brand-cursor{width:.52em;height:.92em;margin-left:.1em;background:var(--accent);animation:cursor-blink 1.1s steps(1) 5}
+@keyframes cursor-blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.brand-cursor{animation:none!important}}
+.mock-sidebar>span .mock-dot{color:var(--accent)}
 
 /* Contraste y tamaño mínimo de texto */
 .service-number,.project-category{color:var(--accent-ink)}
@@ -129,3 +134,5 @@ a.service-row:hover h3,a.service-row:focus-visible h3,a.service-row:hover .servi
   .process-list{grid-template-columns:1fr}
   .quote-note{flex-direction:column;align-items:flex-start}
 }
+
+@media(max-width:760px){.eyebrow{align-items:flex-start}.small-square{margin-top:2px;flex-shrink:0}}
