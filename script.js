@@ -189,7 +189,9 @@ function changeLanguage(lang, persist) {
   document.querySelectorAll('[data-whatsapp]').forEach(a => { a.href = whatsappUrl(a.dataset.waTopic); });
   document.querySelectorAll('[data-wa-text]').forEach(a => { a.textContent = formatPhone(CONTACT.whatsapp); });
   const hasEmail = Boolean(CONTACT.email);
-  document.querySelectorAll('[data-email-wrap]').forEach(w => { w.hidden = !hasEmail; });
+  document.querySelectorAll('[data-email]').forEach(el => {
+  el.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(t.mailSubject)}&body=${encodeURIComponent(t.mailBody)}`;
+});
   document.querySelectorAll('[data-email]').forEach(a => {
     if (!hasEmail) return;
 
