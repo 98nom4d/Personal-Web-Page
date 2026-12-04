@@ -3,7 +3,10 @@
 /* ===== Configuración de contacto =====
    whatsapp: número con prefijo de país, sin "+" ni espacios.
    email: déjelo vacío ('') para ocultar el enlace de correo. */
-const CONTACT = { whatsapp: '34653819815', email: '' };
+const CONTACT = {
+  whatsapp: '34653819815',
+  email: 'jbarros848@gmail.com'
+};
 
 const i18n = {
   es: {
@@ -182,10 +185,16 @@ function changeLanguage(lang, persist) {
   const hasEmail = Boolean(CONTACT.email);
   document.querySelectorAll('[data-email-wrap]').forEach(w => { w.hidden = !hasEmail; });
   document.querySelectorAll('[data-email]').forEach(a => {
-    if (!hasEmail) return;
-    a.href = 'mailto:' + CONTACT.email + '?subject=' + encodeURIComponent(t.mailSubject);
-    if (a.hasAttribute('data-email-text')) a.textContent = CONTACT.email;
-  });
+  if (!hasEmail) return;
+
+  a.href = 'mailto:' + CONTACT.email +
+    '?subject=' + encodeURIComponent(t.mailSubject) +
+    '&body=' + encodeURIComponent(t.mailBody);
+
+  if (a.hasAttribute('data-email-text')) {
+    a.textContent = CONTACT.email;
+  }
+});
   languageButtons.forEach(b => {
     const active = b.dataset.lang === lang;
     b.classList.toggle('active', active);
