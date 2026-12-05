@@ -45,7 +45,7 @@ const i18n = {
     aboutP3: 'Actualmente estoy en España y colaboro en proyectos de forma remota.',
     contactKicker: 'CONTACTO', availability: 'ABIERTO A NUEVOS PROYECTOS', contactTitle1: '¿Tienes un', contactTitle2: 'proyecto en mente?',
     contactLead: 'Cuéntame qué necesitas. Podemos hablar de una web nueva, una mejora, un dashboard o una idea que todavía está tomando forma.',
-    contactButton: 'Escríbeme por WhatsApp', contactEmailButton: 'Escríbeme por e-mail', contactAlt: 'También por:', base: 'ESPAÑA · TRABAJO REMOTO', footerMade: 'DISEÑO Y DESARROLLO PROPIO', backTop: 'VOLVER ARRIBA',
+    contactButton: 'Escríbeme por WhatsApp', contactEmailButton: 'Escríbeme por e-mail', base: 'ESPAÑA · TRABAJO REMOTO', footerMade: 'DISEÑO Y DESARROLLO PROPIO', backTop: 'VOLVER ARRIBA',
     waMsg: 'Hola Jair, he visto tu portafolio y me gustaría hablar sobre un proyecto.', waTopic: 'Servicio', mailSubject: 'Consulta sobre proyecto web',
     pageTitle: 'Jair Júnior — Desarrollo web y datos', meta: 'Jair Júnior — desarrollo web, aplicaciones a medida y dashboards de datos para negocios y profesionales.'
   },
@@ -88,7 +88,7 @@ const i18n = {
     aboutP3: 'Atualmente estou na Espanha e colaboro em projetos remotamente.',
     contactKicker: 'CONTATO', availability: 'DISPONÍVEL PARA NOVOS PROJETOS', contactTitle1: 'Tem um', contactTitle2: 'projeto em mente?',
     contactLead: 'Conte o que você precisa. Podemos conversar sobre um novo site, uma melhoria, um dashboard ou uma ideia ainda em desenvolvimento.',
-    contactButton: 'Chame no WhatsApp', contactEmailButton: 'Envie um e-mail', contactAlt: 'Também por:', base: 'ESPANHA · TRABALHO REMOTO', footerMade: 'DESIGN E DESENVOLVIMENTO PRÓPRIOS', backTop: 'VOLTAR AO TOPO',
+    contactButton: 'Chame no WhatsApp', contactEmailButton: 'Envie um e-mail', base: 'ESPANHA · TRABALHO REMOTO', footerMade: 'DESIGN E DESENVOLVIMENTO PRÓPRIOS', backTop: 'VOLTAR AO TOPO',
     waMsg: 'Olá Jair, vi seu portfólio e gostaria de conversar sobre um projeto.', waTopic: 'Serviço', mailSubject: 'Contato sobre projeto web',
     pageTitle: 'Jair Júnior — Desenvolvimento web e dados', meta: 'Jair Júnior — desenvolvimento web, aplicações sob medida e dashboards de dados para negócios e profissionais.'
   },
@@ -131,7 +131,7 @@ const i18n = {
     aboutP3: 'I’m currently based in Spain and collaborate on projects remotely.',
     contactKicker: 'CONTACT', availability: 'OPEN FOR NEW PROJECTS', contactTitle1: 'Have a project', contactTitle2: 'in mind?',
     contactLead: 'Tell me what you need. We can discuss a new website, an improvement, a dashboard, or an idea that is still taking shape.',
-    contactButton: 'Message me on WhatsApp', contactEmailButton: 'Send me an email', contactAlt: 'Also by:', base: 'SPAIN · REMOTE WORK', footerMade: 'INDEPENDENT DESIGN & DEVELOPMENT', backTop: 'BACK TO TOP',
+    contactButton: 'Message me on WhatsApp', contactEmailButton: 'Send me an email', base: 'SPAIN · REMOTE WORK', footerMade: 'INDEPENDENT DESIGN & DEVELOPMENT', backTop: 'BACK TO TOP',
     waMsg: 'Hi Jair, I saw your portfolio and would like to discuss a project.', waTopic: 'Service', mailSubject: 'Web project inquiry',
     pageTitle: 'Jair Júnior — Web development and data', meta: 'Jair Júnior — web development, custom applications and data dashboards for businesses and professionals.'
   }
