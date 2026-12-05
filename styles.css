@@ -116,8 +116,6 @@ a.service-row:hover h3,a.service-row:focus-visible h3,a.service-row:hover .servi
 
 /* Contacto */
 .contact-button{margin-bottom:24px}
-.contact-section .contact-alt{margin:0 0 115px;max-width:none;font-size:15px}
-.contact-alt a{font-weight:700;border-bottom:1px solid currentColor}
 
 @media(max-width:900px){
   .process-list{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -128,7 +126,7 @@ a.service-row:hover h3,a.service-row:focus-visible h3,a.service-row:hover .servi
   .mock-big{font-size:clamp(28px,7.2vw,52px)!important}
   .process{margin-top:60px}
   .contact-button{margin-bottom:24px}
-  .contact-section .contact-alt{margin-bottom:80px}
+  .contact-actions{margin-bottom:80px}
 }
 @media(max-width:560px){
   .process-list{grid-template-columns:1fr}
@@ -198,7 +196,7 @@ h2 i{font-size:.78em}
 .about-links .i-arrow{margin-left:.4em}
 
 /* ===== Botones de contacto ===== */
-.contact-actions{display:flex;flex-wrap:wrap;gap:14px;margin:38px 0 24px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px;margin:38px 0 115px}
 .contact-actions .contact-button{margin:0}
 .contact-button-alt{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:18px 23px}
 .contact-button-alt:hover{background:var(--ink);color:#fff}
