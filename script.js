@@ -3,10 +3,7 @@
 /* ===== Configuración de contacto =====
    whatsapp: número con prefijo de país, sin "+" ni espacios.
    email: déjelo vacío ('') para ocultar el enlace de correo. */
-const CONTACT = {
-  whatsapp: '34653819815',
-  email: 'jbarros848@gmail.com'
-};
+const CONTACT = { whatsapp: '34653819815', email: 'jbarros848@gmail.com' };
 
 const i18n = {
   es: {
@@ -14,7 +11,7 @@ const i18n = {
     navServices: 'Servicios', navWork: 'Proyectos', navAbout: 'Sobre mí', navContact: 'Contacto', talk: 'Hablemos',
     heroEyebrow: 'JAIR JÚNIOR / DESARROLLO WEB Y DATOS · ESPAÑA', heroTitle1: 'Ideas claras.', heroTitle2: 'Webs bien hechas.',
     heroIntro: 'Creo webs, aplicaciones y dashboards a medida para negocios y profesionales. Claros, rápidos y fáciles de mantener.',
-    viewWork: 'Ver proyectos', startProject: 'Cuéntame tu idea ↗', scroll: 'DESLIZA PARA EXPLORAR',
+    viewWork: 'Ver proyectos', startProject: 'Cuéntame tu idea', scroll: 'DESLIZA PARA EXPLORAR',
     mockLabel: 'JAIR / TALLER DIGITAL', mockUrl: 'portfolio / trabajos', mockCaption: 'SELECCIÓN / TRABAJOS', mockBig1: 'Hecho a', mockBig2: 'medida.', mockSide: 'WEB + DATOS',
     servicesKicker: 'SERVICIOS', servicesTitle: 'Lo que puedo<br><i>hacer por ti.</i>',
     servicesLead: 'Cada negocio necesita algo distinto. Mi trabajo es encontrar una solución útil, sencilla de mantener y con una buena experiencia de uso.',
@@ -23,7 +20,7 @@ const i18n = {
     service3Title: 'Sistemas y aplicaciones web', service3Desc: 'Paneles de administración, áreas privadas, catálogos, reservas e integraciones a medida.',
     service4Title: 'Dashboards y datos', service4Desc: 'Cuadros de mando en Power BI, consultas SQL y automatización de informes, para decidir con datos fiables.',
     service5Title: 'Mejoras y mantenimiento', service5Desc: 'Ajustes de diseño, nuevas funciones, corrección de errores y mejoras de rendimiento.',
-    quoteNote: 'Cada proyecto se presupuesta a medida. Cuéntame qué necesitas y te respondo con una propuesta.', quoteCta: 'Pedir presupuesto ↗',
+    quoteNote: 'Cada proyecto se presupuesta a medida. Cuéntame qué necesitas y te respondo con una propuesta.', quoteCta: 'Pedir presupuesto',
     processTitle: 'Cómo trabajamos juntos',
     step1Title: 'Conversación', step1Desc: 'Me cuentas qué necesitas y para quién es.',
     step2Title: 'Propuesta', step2Desc: 'Te envío alcance, plazo y presupuesto por escrito.',
@@ -48,10 +45,8 @@ const i18n = {
     aboutP3: 'Actualmente estoy en España y colaboro en proyectos de forma remota.',
     contactKicker: 'CONTACTO', availability: 'ABIERTO A NUEVOS PROYECTOS', contactTitle1: '¿Tienes un', contactTitle2: 'proyecto en mente?',
     contactLead: 'Cuéntame qué necesitas. Podemos hablar de una web nueva, una mejora, un dashboard o una idea que todavía está tomando forma.',
-    contactButton: 'Escríbeme por WhatsApp', contactAlt: 'También por:', base: 'ESPAÑA · TRABAJO REMOTO', footerMade: 'DISEÑO Y DESARROLLO PROPIO', backTop: 'VOLVER ARRIBA',
-    waMsg: 'Hola Jair, he visto tu portafolio y me gustaría hablar sobre un proyecto.', waTopic: 'Servicio',
-    mailSubject: 'Solicitud de presupuesto',
-    mailBody: 'Hola Jair,\n\nHe visto tu portafolio y me gustaría solicitar un presupuesto para un proyecto.\n\nMi proyecto consiste en:\n\nQuedo a la espera de tu respuesta.\n\nGracias.',
+    contactButton: 'Escríbeme por WhatsApp', contactEmailButton: 'Escríbeme por e-mail', contactAlt: 'También por:', base: 'ESPAÑA · TRABAJO REMOTO', footerMade: 'DISEÑO Y DESARROLLO PROPIO', backTop: 'VOLVER ARRIBA',
+    waMsg: 'Hola Jair, he visto tu portafolio y me gustaría hablar sobre un proyecto.', waTopic: 'Servicio', mailSubject: 'Consulta sobre proyecto web',
     pageTitle: 'Jair Júnior — Desarrollo web y datos', meta: 'Jair Júnior — desarrollo web, aplicaciones a medida y dashboards de datos para negocios y profesionales.'
   },
   pt: {
@@ -59,7 +54,7 @@ const i18n = {
     navServices: 'Serviços', navWork: 'Projetos', navAbout: 'Sobre mim', navContact: 'Contato', talk: 'Vamos conversar',
     heroEyebrow: 'JAIR JÚNIOR / DESENVOLVIMENTO WEB E DADOS · ESPANHA', heroTitle1: 'Ideias claras.', heroTitle2: 'Sites bem feitos.',
     heroIntro: 'Crio sites, aplicações e dashboards sob medida para negócios e profissionais. Claros, rápidos e fáceis de manter.',
-    viewWork: 'Ver projetos', startProject: 'Conte sua ideia ↗', scroll: 'ROLE PARA EXPLORAR',
+    viewWork: 'Ver projetos', startProject: 'Conte sua ideia', scroll: 'ROLE PARA EXPLORAR',
     mockLabel: 'JAIR / OFICINA DIGITAL', mockUrl: 'portfólio / trabalhos', mockCaption: 'SELEÇÃO / TRABALHOS', mockBig1: 'Sob', mockBig2: 'medida.', mockSide: 'WEB + DADOS',
     servicesKicker: 'SERVIÇOS', servicesTitle: 'O que posso<br><i>fazer por você.</i>',
     servicesLead: 'Cada negócio tem necessidades diferentes. Meu trabalho é encontrar uma solução útil, fácil de manter e agradável de usar.',
@@ -68,7 +63,7 @@ const i18n = {
     service3Title: 'Sistemas e aplicações web', service3Desc: 'Painéis administrativos, áreas restritas, catálogos, agendamentos e integrações sob medida.',
     service4Title: 'Dashboards e dados', service4Desc: 'Painéis em Power BI, consultas SQL e automação de relatórios, para decidir com dados confiáveis.',
     service5Title: 'Melhorias e manutenção', service5Desc: 'Ajustes visuais, novas funcionalidades, correção de erros e melhorias de desempenho.',
-    quoteNote: 'Cada projeto é orçado sob medida. Conte o que você precisa e eu respondo com uma proposta.', quoteCta: 'Pedir orçamento ↗',
+    quoteNote: 'Cada projeto é orçado sob medida. Conte o que você precisa e eu respondo com uma proposta.', quoteCta: 'Pedir orçamento',
     processTitle: 'Como trabalhamos juntos',
     step1Title: 'Conversa', step1Desc: 'Você conta o que precisa e para quem é.',
     step2Title: 'Proposta', step2Desc: 'Envio escopo, prazo e orçamento por escrito.',
@@ -93,10 +88,8 @@ const i18n = {
     aboutP3: 'Atualmente estou na Espanha e colaboro em projetos remotamente.',
     contactKicker: 'CONTATO', availability: 'DISPONÍVEL PARA NOVOS PROJETOS', contactTitle1: 'Tem um', contactTitle2: 'projeto em mente?',
     contactLead: 'Conte o que você precisa. Podemos conversar sobre um novo site, uma melhoria, um dashboard ou uma ideia ainda em desenvolvimento.',
-    contactButton: 'Chame no WhatsApp', contactAlt: 'Também por:', base: 'ESPANHA · TRABALHO REMOTO', footerMade: 'DESIGN E DESENVOLVIMENTO PRÓPRIOS', backTop: 'VOLTAR AO TOPO',
-    waMsg: 'Olá Jair, vi seu portfólio e gostaria de conversar sobre um projeto.', waTopic: 'Serviço',
-    mailSubject: 'Solicitação de orçamento',
-    mailBody: 'Olá Jair,\n\nConheci seu portfólio e gostaria de solicitar um orçamento para um projeto.\n\nMeu projeto consiste em:\n\nAguardo seu retorno.\n\nObrigado!',
+    contactButton: 'Chame no WhatsApp', contactEmailButton: 'Envie um e-mail', contactAlt: 'Também por:', base: 'ESPANHA · TRABALHO REMOTO', footerMade: 'DESIGN E DESENVOLVIMENTO PRÓPRIOS', backTop: 'VOLTAR AO TOPO',
+    waMsg: 'Olá Jair, vi seu portfólio e gostaria de conversar sobre um projeto.', waTopic: 'Serviço', mailSubject: 'Contato sobre projeto web',
     pageTitle: 'Jair Júnior — Desenvolvimento web e dados', meta: 'Jair Júnior — desenvolvimento web, aplicações sob medida e dashboards de dados para negócios e profissionais.'
   },
   en: {
@@ -104,7 +97,7 @@ const i18n = {
     navServices: 'Services', navWork: 'Projects', navAbout: 'About', navContact: 'Contact', talk: "Let's talk",
     heroEyebrow: 'JAIR JÚNIOR / WEB DEVELOPMENT & DATA · SPAIN', heroTitle1: 'Clear ideas.', heroTitle2: 'Well-built websites.',
     heroIntro: 'I build custom websites, web apps and dashboards for businesses and professionals. Clear, fast and easy to maintain.',
-    viewWork: 'See projects', startProject: 'Tell me your idea ↗', scroll: 'SCROLL TO EXPLORE',
+    viewWork: 'See projects', startProject: 'Tell me your idea', scroll: 'SCROLL TO EXPLORE',
     mockLabel: 'JAIR / DIGITAL WORKSHOP', mockUrl: 'portfolio / work', mockCaption: 'SELECTED / WORKS', mockBig1: 'Built to', mockBig2: 'work.', mockSide: 'WEB + DATA',
     servicesKicker: 'SERVICES', servicesTitle: 'What I can<br><i>build for you.</i>',
     servicesLead: 'Every business is different. My job is to find a useful solution that is easy to maintain and enjoyable to use.',
@@ -113,7 +106,7 @@ const i18n = {
     service3Title: 'Web apps and systems', service3Desc: 'Admin panels, private areas, catalogs, bookings and custom integrations.',
     service4Title: 'Dashboards and data', service4Desc: 'Power BI dashboards, SQL queries and report automation, so you can decide with reliable data.',
     service5Title: 'Improvements and maintenance', service5Desc: 'Design updates, new features, bug fixes and performance improvements.',
-    quoteNote: 'Every project is quoted individually. Tell me what you need and I will reply with a proposal.', quoteCta: 'Request a quote ↗',
+    quoteNote: 'Every project is quoted individually. Tell me what you need and I will reply with a proposal.', quoteCta: 'Request a quote',
     processTitle: 'How we work together',
     step1Title: 'Conversation', step1Desc: 'You tell me what you need and who it is for.',
     step2Title: 'Proposal', step2Desc: 'I send scope, timeline and quote in writing.',
@@ -138,10 +131,8 @@ const i18n = {
     aboutP3: 'I’m currently based in Spain and collaborate on projects remotely.',
     contactKicker: 'CONTACT', availability: 'OPEN FOR NEW PROJECTS', contactTitle1: 'Have a project', contactTitle2: 'in mind?',
     contactLead: 'Tell me what you need. We can discuss a new website, an improvement, a dashboard, or an idea that is still taking shape.',
-    contactButton: 'Message me on WhatsApp', contactAlt: 'Also by:', base: 'SPAIN · REMOTE WORK', footerMade: 'INDEPENDENT DESIGN & DEVELOPMENT', backTop: 'BACK TO TOP',
-    waMsg: 'Hi Jair, I saw your portfolio and would like to discuss a project.', waTopic: 'Service',
-    mailSubject: 'Request for a quote',
-    mailBody: 'Hi Jair,\n\nI saw your portfolio and would like to request a quote for a project.\n\nMy project consists of:\n\nI look forward to hearing from you.\n\nThank you!',
+    contactButton: 'Message me on WhatsApp', contactEmailButton: 'Send me an email', contactAlt: 'Also by:', base: 'SPAIN · REMOTE WORK', footerMade: 'INDEPENDENT DESIGN & DEVELOPMENT', backTop: 'BACK TO TOP',
+    waMsg: 'Hi Jair, I saw your portfolio and would like to discuss a project.', waTopic: 'Service', mailSubject: 'Web project inquiry',
     pageTitle: 'Jair Júnior — Web development and data', meta: 'Jair Júnior — web development, custom applications and data dashboards for businesses and professionals.'
   }
 };
@@ -189,19 +180,11 @@ function changeLanguage(lang, persist) {
   document.querySelectorAll('[data-whatsapp]').forEach(a => { a.href = whatsappUrl(a.dataset.waTopic); });
   document.querySelectorAll('[data-wa-text]').forEach(a => { a.textContent = formatPhone(CONTACT.whatsapp); });
   const hasEmail = Boolean(CONTACT.email);
-  document.querySelectorAll('[data-email]').forEach(el => {
-  el.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(t.mailSubject)}&body=${encodeURIComponent(t.mailBody)}`;
-});
+  document.querySelectorAll('[data-email-wrap]').forEach(w => { w.hidden = !hasEmail; });
   document.querySelectorAll('[data-email]').forEach(a => {
     if (!hasEmail) return;
-
-    a.href = 'mailto:' + CONTACT.email +
-      '?subject=' + encodeURIComponent(t.mailSubject) +
-      '&body=' + encodeURIComponent(t.mailBody);
-
-    if (a.hasAttribute('data-email-text')) {
-      a.textContent = CONTACT.email;
-    }
+    a.href = 'mailto:' + CONTACT.email + '?subject=' + encodeURIComponent(t.mailSubject);
+    if (a.hasAttribute('data-email-text')) a.textContent = CONTACT.email;
   });
   languageButtons.forEach(b => {
     const active = b.dataset.lang === lang;
